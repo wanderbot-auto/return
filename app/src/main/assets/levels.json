@@ -1,0 +1,72 @@
+{
+  "chapters": [
+    {
+      "id": "chapter_1",
+      "title": "晨光花园",
+      "coverTheme": "meadow",
+      "levels": [
+        { "id": "c1_l1", "title": "露珠初醒", "imageAsset": "meadow_dawn", "rows": 2, "cols": 2, "targetTimeSec": 40, "graceTimeSec": 70, "firstClearHintReward": 2 },
+        { "id": "c1_l2", "title": "风铃草坡", "imageAsset": "flower_breeze", "rows": 2, "cols": 2, "targetTimeSec": 45, "graceTimeSec": 75, "firstClearHintReward": 2 },
+        { "id": "c1_l3", "title": "暖阳小径", "imageAsset": "sunlit_path", "rows": 2, "cols": 2, "targetTimeSec": 50, "graceTimeSec": 80, "firstClearHintReward": 2 },
+        { "id": "c1_l4", "title": "蝶影午后", "imageAsset": "butterfly_grove", "rows": 3, "cols": 3, "targetTimeSec": 85, "graceTimeSec": 130, "firstClearHintReward": 2 },
+        { "id": "c1_l5", "title": "花海轻语", "imageAsset": "petal_field", "rows": 3, "cols": 3, "targetTimeSec": 90, "graceTimeSec": 135, "firstClearHintReward": 2 },
+        { "id": "c1_l6", "title": "午茶角落", "imageAsset": "garden_tea", "rows": 3, "cols": 3, "targetTimeSec": 95, "graceTimeSec": 140, "firstClearHintReward": 2 },
+        { "id": "c1_l7", "title": "湖边躺椅", "imageAsset": "lakeside_rest", "rows": 3, "cols": 3, "targetTimeSec": 100, "graceTimeSec": 145, "firstClearHintReward": 2 },
+        { "id": "c1_l8", "title": "林间野餐", "imageAsset": "picnic_glade", "rows": 3, "cols": 3, "targetTimeSec": 105, "graceTimeSec": 150, "firstClearHintReward": 2 },
+        { "id": "c1_l9", "title": "晨雾蔷薇", "imageAsset": "rose_mist", "rows": 3, "cols": 3, "targetTimeSec": 110, "graceTimeSec": 155, "firstClearHintReward": 2 },
+        { "id": "c1_l10", "title": "回响花房", "imageAsset": "glass_garden", "rows": 3, "cols": 3, "targetTimeSec": 115, "graceTimeSec": 160, "firstClearHintReward": 2 }
+      ]
+    },
+    {
+      "id": "chapter_2",
+      "title": "微风旅途",
+      "coverTheme": "coast",
+      "levels": [
+        { "id": "c2_l1", "title": "海湾早班车", "imageAsset": "coast_drive", "rows": 3, "cols": 3, "targetTimeSec": 95, "graceTimeSec": 145, "firstClearHintReward": 2 },
+        { "id": "c2_l2", "title": "浅滩白帆", "imageAsset": "sail_bay", "rows": 3, "cols": 3, "targetTimeSec": 100, "graceTimeSec": 150, "firstClearHintReward": 2 },
+        { "id": "c2_l3", "title": "露台海风", "imageAsset": "terrace_breeze", "rows": 3, "cols": 3, "targetTimeSec": 105, "graceTimeSec": 155, "firstClearHintReward": 2 },
+        { "id": "c2_l4", "title": "浪花邮局", "imageAsset": "shore_post", "rows": 4, "cols": 4, "targetTimeSec": 165, "graceTimeSec": 235, "firstClearHintReward": 2 },
+        { "id": "c2_l5", "title": "山海公路", "imageAsset": "ridge_road", "rows": 4, "cols": 4, "targetTimeSec": 170, "graceTimeSec": 240, "firstClearHintReward": 2 },
+        { "id": "c2_l6", "title": "云影码头", "imageAsset": "cloud_dock", "rows": 4, "cols": 4, "targetTimeSec": 175, "graceTimeSec": 245, "firstClearHintReward": 2 },
+        { "id": "c2_l7", "title": "夏末灯塔", "imageAsset": "late_summer_lighthouse", "rows": 4, "cols": 4, "targetTimeSec": 180, "graceTimeSec": 250, "firstClearHintReward": 2 },
+        { "id": "c2_l8", "title": "潮汐小站", "imageAsset": "tide_station", "rows": 4, "cols": 4, "targetTimeSec": 185, "graceTimeSec": 255, "firstClearHintReward": 2 },
+        { "id": "c2_l9", "title": "桥边白云", "imageAsset": "bridge_clouds", "rows": 4, "cols": 4, "targetTimeSec": 190, "graceTimeSec": 260, "firstClearHintReward": 2 },
+        { "id": "c2_l10", "title": "晚风车窗", "imageAsset": "window_twilight", "rows": 4, "cols": 4, "targetTimeSec": 195, "graceTimeSec": 265, "firstClearHintReward": 2 }
+      ]
+    },
+    {
+      "id": "chapter_3",
+      "title": "湖畔黄昏",
+      "coverTheme": "cabin",
+      "levels": [
+        { "id": "c3_l1", "title": "木桥余晖", "imageAsset": "sunset_bridge", "rows": 4, "cols": 4, "targetTimeSec": 180, "graceTimeSec": 255, "firstClearHintReward": 2 },
+        { "id": "c3_l2", "title": "篝火木屋", "imageAsset": "camp_cabin", "rows": 4, "cols": 4, "targetTimeSec": 185, "graceTimeSec": 260, "firstClearHintReward": 2 },
+        { "id": "c3_l3", "title": "镜湖船坞", "imageAsset": "mirror_lake", "rows": 4, "cols": 4, "targetTimeSec": 190, "graceTimeSec": 265, "firstClearHintReward": 2 },
+        { "id": "c3_l4", "title": "山谷茶舍", "imageAsset": "valley_tea", "rows": 5, "cols": 5, "targetTimeSec": 275, "graceTimeSec": 380, "firstClearHintReward": 2 },
+        { "id": "c3_l5", "title": "橘色木栈", "imageAsset": "orange_pier", "rows": 5, "cols": 5, "targetTimeSec": 285, "graceTimeSec": 390, "firstClearHintReward": 2 },
+        { "id": "c3_l6", "title": "湖心信号灯", "imageAsset": "lake_signal", "rows": 5, "cols": 5, "targetTimeSec": 295, "graceTimeSec": 400, "firstClearHintReward": 2 },
+        { "id": "c3_l7", "title": "木窗暮色", "imageAsset": "window_lantern", "rows": 5, "cols": 5, "targetTimeSec": 305, "graceTimeSec": 410, "firstClearHintReward": 2 },
+        { "id": "c3_l8", "title": "山路归途", "imageAsset": "homeward_hill", "rows": 5, "cols": 5, "targetTimeSec": 315, "graceTimeSec": 420, "firstClearHintReward": 2 },
+        { "id": "c3_l9", "title": "静夜露台", "imageAsset": "quiet_deck", "rows": 5, "cols": 5, "targetTimeSec": 325, "graceTimeSec": 430, "firstClearHintReward": 2 },
+        { "id": "c3_l10", "title": "炊烟晚餐", "imageAsset": "dinner_smoke", "rows": 5, "cols": 5, "targetTimeSec": 335, "graceTimeSec": 440, "firstClearHintReward": 2 }
+      ]
+    },
+    {
+      "id": "chapter_4",
+      "title": "星夜山谷",
+      "coverTheme": "aurora",
+      "levels": [
+        { "id": "c4_l1", "title": "夜空索道", "imageAsset": "night_cable", "rows": 5, "cols": 5, "targetTimeSec": 300, "graceTimeSec": 410, "firstClearHintReward": 2 },
+        { "id": "c4_l2", "title": "雪松极光", "imageAsset": "cedar_aurora", "rows": 5, "cols": 5, "targetTimeSec": 310, "graceTimeSec": 420, "firstClearHintReward": 2 },
+        { "id": "c4_l3", "title": "星轨营地", "imageAsset": "starlit_camp", "rows": 5, "cols": 5, "targetTimeSec": 320, "graceTimeSec": 430, "firstClearHintReward": 2 },
+        { "id": "c4_l4", "title": "雾岭灯径", "imageAsset": "mist_ridge", "rows": 6, "cols": 6, "targetTimeSec": 430, "graceTimeSec": 560, "firstClearHintReward": 2 },
+        { "id": "c4_l5", "title": "极光湖湾", "imageAsset": "aurora_bay", "rows": 6, "cols": 6, "targetTimeSec": 440, "graceTimeSec": 570, "firstClearHintReward": 2 },
+        { "id": "c4_l6", "title": "冰原灯塔", "imageAsset": "polar_light", "rows": 6, "cols": 6, "targetTimeSec": 450, "graceTimeSec": 580, "firstClearHintReward": 2 },
+        { "id": "c4_l7", "title": "星夜缆车站", "imageAsset": "sky_station", "rows": 6, "cols": 6, "targetTimeSec": 460, "graceTimeSec": 590, "firstClearHintReward": 2 },
+        { "id": "c4_l8", "title": "雪谷邮差", "imageAsset": "snow_post", "rows": 6, "cols": 6, "targetTimeSec": 470, "graceTimeSec": 600, "firstClearHintReward": 2 },
+        { "id": "c4_l9", "title": "小镇午夜", "imageAsset": "midnight_town", "rows": 6, "cols": 6, "targetTimeSec": 480, "graceTimeSec": 610, "firstClearHintReward": 2 },
+        { "id": "c4_l10", "title": "银河回声", "imageAsset": "galaxy_echo", "rows": 6, "cols": 6, "targetTimeSec": 490, "graceTimeSec": 620, "firstClearHintReward": 2 }
+      ]
+    }
+  ]
+}
